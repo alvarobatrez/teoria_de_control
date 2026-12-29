@@ -104,4 +104,50 @@ Si $x=x(t)$ es función del tiempo, también se escribe $\ddot{x}$.
 \textbf{Derivada de orden $n$.}
 \[ \frac{d^{n}y}{dx^{n}}=y^{(n)}=D^{n}y. \]
 
+\subsubsection{Ecuaciones diferenciales}
+
+\textbf{Definición.} Ecuación que relaciona una función con sus derivadas.
+\begin{itemize}
+  \item $x=x(t)$ con $\ddot{x}+8\dot{x}+7x=0$.
+  \item $x\,x^{(5)}+\cos(t)\,e^{tx}+(x''x'x)^{6}=\sin(5t)$.
+  \item EDO: una sola variable independiente; derivadas ordinarias, no parciales.
+\end{itemize}
+
+\textbf{Orden.} El de la mayor derivada que aparece. Las ecuaciones anteriores son de orden 2 y 5, respectivamente (en la segunda, la mayor derivada es $x^{(5)}$).
+
+\textbf{Resolver.} Hallar una función que satisfaga la ecuación; a menudo difícil o imposible. Comprobar una solución propuesta es fácil: sustituir.
+
+\textbf{Ejemplo (comprobación).} Verificar que $y=e^{5t}$ satisface $\dot{y}=5y$.
+\[ \dot{y}=5e^{5t}=5y. \]
+Lados iguales: $\boxed{y=e^{5t}\text{ es solución}}$.
+
+\textbf{Ejemplo (rechazo).} Ver que $y=t^{4}$ no satisface $\dot{y}=y/t$.
+\[ \dot{y}=4t^{3},\qquad \frac{y}{t}=t^{3}. \]
+Lados distintos: $\boxed{y=t^{4}\text{ no es solución}}$.
+
+\textbf{Parametrización de soluciones.} Una EDO suele tener varias soluciones; se describen todas con parámetros.
+
+\textbf{Ejemplo.} Hallar todas las soluciones de $\ddot{x}=6t$. Integrar: $\dot{x}=3t^{2}+c_{1}$. Integrar de nuevo:
+\[ \boxed{x(t)=t^{3}+c_{1}t+c_{2}}. \]
+Cada $(c_{1},c_{2})$ da una solución; p. ej. $t^{3}+2t+1$ y $t^{3}+\pi t+2$.
+
+\textbf{Problema de valor inicial (PVI).} EDO junto con condiciones iniciales.
+
+\textbf{Ejemplo.} Resolver $\ddot{x}=6t$ con $x(1)=4$, $\dot{x}(1)=4$. Solución general: $x=t^{3}+c_{1}t+c_{2}$, $\dot{x}=3t^{2}+c_{1}$.
+\[
+\begin{aligned}
+\dot{x}(1)&=3+c_{1}=4 &&\Rightarrow c_{1}=1,\\
+x(1)&=1+c_{1}+c_{2}=4 &&\Rightarrow c_{2}=2.
+\end{aligned}
+\]
+\[ \boxed{x(t)=t^{3}+t+2}. \]
+
+\textbf{Siglas.}
+\begin{itemize}
+  \item DE: ecuación diferencial.
+  \item ODE: ecuación diferencial ordinaria.
+  \item IVP: problema de valor inicial.
+  \item IC: condiciones iniciales.
+\end{itemize}
+
 \end{document}
