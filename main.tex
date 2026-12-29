@@ -150,4 +150,38 @@ x(1)&=1+c_{1}+c_{2}=4 &&\Rightarrow c_{2}=2.
   \item IC: condiciones iniciales.
 \end{itemize}
 
+\subsection{Separación de variables}
+
+\subsubsection{La EDO más importante}
+
+\textbf{Ecuación.} La razón de cambio de $y$ es proporcional a $y$:
+\[ \dot{y}=ay. \]
+
+\textbf{Formas equivalentes.}
+\[ \dot{y}=ay;\qquad \frac{dy}{dt}=ay(t);\qquad y'=ay;\qquad \dot{y}-ay=0. \]
+
+\textbf{Solución.}
+\[ y(t)=Ce^{at},\qquad C \text{ constante cualquiera}. \]
+Comprobación: $\dot{y}=aCe^{at}=ay$.
+
+\textbf{Interpretación.} Crecimiento exponencial si $a>0$; decaimiento si $a<0$. $a$ es la constante de crecimiento o decaimiento.
+
+\subsubsection{Otros ejemplos básicos}
+
+\textbf{Solución general.} Expresión que parametriza todas las soluciones de una EDO.
+
+\textbf{Ejemplo.} Resolver $\frac{dy}{dx}=4x$: antiderivada de $4x$.
+\[ \boxed{y(x)=2x^{2}+c}. \]
+$c$ parametriza todas las soluciones.
+
+\textbf{Modelos.}
+\begin{itemize}
+  \item Enfriamiento de Newton: $T'=-k(T-T_{E})$, $k>0$; el signo $-$ hace que $T$ tienda a $T_{E}$.
+  \item Gravedad constante: $\frac{d^{2}y}{dt^{2}}=-g$; $y$ altura, $g=9.8\ \text{m/s}^{2}$.
+  \item Gravitación de Newton: $\frac{d^{2}r}{dt^{2}}=-\frac{GM_{E}}{r^{2}}$; $M_{E}$ masa de la Tierra, $G$ constante gravitacional.
+  \item Oscilador armónico (Hooke): $m\ddot{x}=-kx \iff m\ddot{x}+kx=0$; $k$ constante del resorte, $x$ estiramiento desde el equilibrio; fuerza hacia el equilibrio.
+  \item Oscilador amortiguado: $m\ddot{x}=-kx-b\dot{x} \iff m\ddot{x}+b\dot{x}+kx=0$; $b$ constante de amortiguamiento, $-b\dot{x}$ fuerza de amortiguamiento.
+  \item Oscilador amortiguado con fuerza externa: $m\ddot{x}=-kx-b\dot{x}+F(t) \iff m\ddot{x}+b\dot{x}+kx=F(t)$.
+\end{itemize}
+
 \end{document}
