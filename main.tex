@@ -211,4 +211,68 @@ Exponenciar: $|y|=e^{c_{1}}e^{-2t}$, $y=\pm e^{c_{1}}e^{-2t}$. Con $C=\pm e^{c_{
 \[ \boxed{y(t)=Ce^{-2t}}. \]
 Solución perdida: $y=0$.
 
+\subsubsection{Dominio de una solución}
+
+\textbf{Ejemplo.} Resolver el PVI $y'=y^{2}$, $y(0)=\frac{1}{2}$.
+Separar: $\frac{dy}{y^{2}}=dx$. Integrar: $-\frac{1}{y}=x+C$. Despejar: $y=-\frac{1}{x+C}$.
+Condición inicial: $y(0)=\frac{1}{2}=-\frac{1}{C}\Rightarrow C=-2$.
+\[ \boxed{y(x)=\frac{1}{2-x}}. \]
+
+\textbf{Explosión.} $y\to\infty$ cuando $x\to2^{-}$ (asíntota vertical en $x=2$). La expresión define dos soluciones:
+\[ y(x)=\frac{1}{2-x},\ x\in(-\infty,2);\qquad y(x)=\frac{1}{2-x},\ x\in(2,\infty). \]
+El PVI toma la rama que contiene $x=0$: dominio $(-\infty,2)$.
+
+\textbf{Regla de dominio.} Una solución de una EDO tiene por dominio un único intervalo; no se prolonga continuamente de una rama a otra.
+
+\subsubsection{Problemas}
+
+\textbf{Ejemplo 1.} Resolver por separación $\frac{dy}{dx}=3-y$, $y(0)=0$.
+Separar: $\frac{dy}{3-y}=dx$. Integrar: $-\ln|3-y|=x+c$, $|3-y|=Ce^{-x}$.
+Despejar: $y=3-Ce^{-x}$. Condición inicial: $y(0)=3-C=0\Rightarrow C=3$.
+\[ \boxed{y=3(1-e^{-x})}. \]
+
+\textbf{Ejemplo 2.} Resolver por separación $\frac{dy}{dx}=\frac{(y-2)^{2}}{(x+2)^{2}}$ y despejar $y$.
+Separar: $\frac{dy}{(y-2)^{2}}=\frac{dx}{(x+2)^{2}}$. Integrar: $-\frac{1}{y-2}=-\frac{1}{x+2}+c$.
+Despejar: $\frac{1}{y-2}=\frac{1-c(x+2)}{x+2}$.
+\[ \boxed{y=2+\frac{x+2}{1-c(x+2)}}. \]
+
+\textbf{Ejemplo 3.} La rapidez de cambio del área de un cultivo es proporcional a la raíz cuadrada de su área. Modelar.
+Sea $A=A(t)$ el área:
+\[ \boxed{\frac{dA}{dt}=k\sqrt{A}},\qquad k>0. \]
+
+\textbf{Ejemplo 4.} La rapidez de cambio del tamaño de una población es proporcional al cuadrado de su tamaño. Modelar.
+Sea $P=P(t)$ el tamaño:
+\[ \boxed{\frac{dP}{dt}=kP^{2}},\qquad k>0. \]
+
+\textbf{Ejemplo 5.} Un depósito de capacidad $200$ L se llena a una rapidez proporcional al volumen que falta. Modelar.
+Sea $V=V(t)$ el volumen llenado:
+\[ \boxed{\frac{dV}{dt}=k(200-V)},\qquad k>0. \]
+
+\textbf{Ejemplo 6.} Un fármaco decae exponencialmente con vida media de 4 h. En un procedimiento de 4 h se necesitan al menos 25 mg/kg. ¿Dosis inicial para un paciente de 80 kg?
+$x(t)=x_{0}e^{-kt}$, $k=\frac{\ln2}{4}$. Decreciente: mínimo en $t=4$; $x(4)=25\cdot80=2000$ mg.
+$x_{0}=x(4)e^{4k}=2000e^{\ln2}$.
+\[ \boxed{x_{0}=4000\ \text{mg}}. \]
+
+\textbf{Ejemplo 7.} Nevada temprana; un quitanieves sale a las 7AM. A las 8AM recorrió 2 millas y tarda 3 h más en recorrer otras 2 millas. $t=0$ al empezar a nevar, $x$ distancia; limpieza a rapidez constante.
+a) Altura de nieve $k_{1}t$: $\Delta x\cdot k_{1}t\approx k_{2}\Delta t\Rightarrow \frac{dx}{dt}=\frac{k}{t}$.
+b) $x=k\ln t+C$. Con $t_{1}$ a las 7AM: $2=k\ln\frac{t_{1}+1}{t_{1}}$, $4=k\ln\frac{t_{1}+4}{t_{1}}$.
+Dividiendo: $\frac{t_{1}+4}{t_{1}}=\left(\frac{t_{1}+1}{t_{1}}\right)^{2}\Rightarrow t_{1}(t_{1}+4)=(t_{1}+1)^{2}\Rightarrow t_{1}=\frac{1}{2}$.
+\[ \boxed{\text{Empezó a nevar a las 6:30AM}}. \]
+
+\textbf{Ejemplo 8.} Tanque de 100 L con 20 g de sal; entra agua pura y sale mezcla a 5 L/min, mezcla uniforme.
+a) $\frac{dx}{dt}=0-5\cdot\frac{x}{100}=-0.05x$, $x(0)=20$.
+b) $x(t)=20e^{-0.05t}$; $x(t)=2\Rightarrow e^{-0.05t}=\frac{1}{10}\Rightarrow t=\frac{\ln10}{0.05}$.
+\[ \boxed{t=20\ln10\approx46.05\ \text{min}}. \]
+
+\subsubsection{Datación por radiocarbono}
+
+\textbf{Modelo.} La cantidad $x$ de C$^{14}$ en un organismo muerto decae a rapidez proporcional a $x$; $t$ tiempo desde la muerte:
+\[ \frac{dx}{dt}=-kx,\qquad k>0. \]
+
+\textbf{Ejemplo.} El 50\% del C$^{14}$ permanece tras 5000 años. En un carbón se ha descompuesto el 75\% del C$^{14}$ inicial. ¿Hace cuánto murió el organismo?
+Separar: $\frac{dx}{x}=-k\,dt$. Integrar: $\ln x=-kt+c$. Exponenciar: $x=Ae^{-kt}$, $A=x(0)$.
+Constante: $0.5=e^{-5000k}\Rightarrow \ln0.5=-5000k\Rightarrow k=\frac{\ln2}{5000}$.
+Edad: $0.25=e^{-kt}\Rightarrow \ln0.25=-kt\Rightarrow t=\frac{2\ln2}{k}$.
+\[ \boxed{t=10000\ \text{años}}. \]
+
 \end{document}
