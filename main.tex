@@ -184,4 +184,31 @@ $c$ parametriza todas las soluciones.
   \item Oscilador amortiguado con fuerza externa: $m\ddot{x}=-kx-b\dot{x}+F(t) \iff m\ddot{x}+b\dot{x}+kx=F(t)$.
 \end{itemize}
 
+\subsubsection{Ecuaciones separables}
+
+\textbf{Ecuación separable.} Las dos variables se separan por álgebra, cada una completamente en un lado. Forma $y'=f(x)g(y)$: separar $\frac{dy}{g(y)}=f(x)\,dx$, integrar y despejar $y$.
+
+\textbf{Ejemplo.} Resolver $y'=2x(y-3)$.
+Separar: $\frac{dy}{y-3}=2x\,dx$. Integrar: $\ln|y-3|=x^{2}+c$.
+Despejar: $|y-3|=e^{c}e^{x^{2}}$, $y-3=\pm e^{c}e^{x^{2}}$. Con $C=\pm e^{c}$:
+\[ \boxed{y(x)=3+Ce^{x^{2}}}. \]
+
+\textbf{Soluciones perdidas.} En $y'=f(x)g(y)$, toda raíz de $g(y)$ da una solución constante perdida: separar exige $g(y)\neq0$.
+
+\textbf{Ejemplo.} Hallar todas las soluciones de $y'=2x(2-y)^{2}$.
+Solución constante: $y=2$ (ambos lados se anulan).
+Separar: $\frac{dy}{(2-y)^{2}}=2x\,dx$. Integrar: $\frac{1}{2-y}=x^{2}+C$. Despejar:
+\[ \boxed{y(x)=2-\frac{1}{x^{2}+C}}. \]
+$y=2$ no está en la familia: solución perdida (se divide por $(2-y)^{2}$, válido solo si $y\neq2$).
+
+\textbf{Ejemplo.} Hallar las soluciones perdidas de $y'=(x+1)e^{x}(y^{2}-6y+8)$.
+$y^{2}-6y+8=(y-2)(y-4)$, raíces $y=2$ e $y=4$:
+\[ \boxed{y(x)=2,\quad y(x)=4}. \]
+
+\textbf{Ejemplo.} Resolver $\dot{y}=-2y$ por separación.
+Separar: $\frac{dy}{y}=-2\,dt$. Integrar: $\ln|y|=-2t+c_{1}$.
+Exponenciar: $|y|=e^{c_{1}}e^{-2t}$, $y=\pm e^{c_{1}}e^{-2t}$. Con $C=\pm e^{c_{1}}$:
+\[ \boxed{y(t)=Ce^{-2t}}. \]
+Solución perdida: $y=0$.
+
 \end{document}
